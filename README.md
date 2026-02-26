@@ -1,0 +1,1 @@
+A test project for learning how to use the WebGPU graphics API in C++. I plan to use this in a rust project, but I am getting my bearings with the API in C++ fist to try to implement it in a previous game engine. 
